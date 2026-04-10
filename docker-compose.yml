@@ -1,0 +1,12 @@
+services:
+  backend:
+    build:
+      context: ./book_service
+    ports:
+      - "5001:5000"
+
+  frontend:
+    build:
+      context: ./templates
+    ports:
+      - "8080:80"

@@ -1,0 +1,36 @@
+{
+    "table_name": "Books",
+    "primary_key": "book_id",
+    "columns": {
+        "book_id": "str",
+        "genre": "str",
+        "pages": "int",
+        "author": "str"
+    },
+    "rows": [
+        {
+            "book_id": "The Alchemist",
+            "genre": "Adventure",
+            "pages": 163,
+            "author": "Paulo Coelho"
+        },
+        {
+            "book_id": "Harry Potter",
+            "genre": "Fantasy",
+            "pages": 223,
+            "author": "J.K. Rowling"
+        },
+        {
+            "book_id": "Steve Jobs",
+            "genre": "Biography",
+            "pages": 656,
+            "author": "Walter Isaacson"
+        },
+        {
+            "book_id": "The Hobbit",
+            "genre": "Fantasy",
+            "pages": 310,
+            "author": "J.R.R. Tolkien"
+        }
+    ]
+}
